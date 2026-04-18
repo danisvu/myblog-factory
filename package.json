@@ -1,0 +1,16 @@
+{
+  "name": "myblog-factory",
+  "version": "0.1.0",
+  "description": "Personal blog built with The Factory Model",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "lint": "echo 'Lint will be added in Stage 3' && exit 0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "express": "^5.2.1"
+  }
+}
